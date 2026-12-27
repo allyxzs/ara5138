@@ -1,0 +1,33 @@
+{
+ "n": 5138,
+ "name": "Game Soundtracks Guide",
+ "function": "Interactive game soundtracks guide with educational guidance, myths and truths and FAQs",
+ "palette": "#90e0a8",
+ "layout": "arcade",
+ "port": 51380,
+ "defaults": [
+  26.0,
+  6.5,
+  1.0,
+  8.0
+ ],
+ "result": [
+  19.5,
+  2.44,
+  14.5,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (soundtrack tracks)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M46 88 V34 l40-10 v52\" fill=\"none\" stroke=\"#90e0a8\" stroke-width=\"6\" stroke-linejoin=\"round\"/><circle cx=\"34\" cy=\"88\" r=\"12\" fill=\"none\" stroke=\"#90e0a8\" stroke-width=\"6\"/><circle cx=\"74\" cy=\"76\" r=\"12\" fill=\"none\" stroke=\"#90e0a8\" stroke-width=\"6\"/><path d=\"M46 52 l40-10\" stroke=\"#90e0a8\" stroke-width=\"5\"/></svg>"
+}
